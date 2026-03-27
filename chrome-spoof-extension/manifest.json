@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Identity",
+  "version": "1.0",
+  "description": "Makes the browser appear as standard Google Chrome",
+  "content_scripts": [
+    {
+      "matches": ["*://*.google.com/*", "*://accounts.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}

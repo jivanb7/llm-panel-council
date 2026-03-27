@@ -1,0 +1,16 @@
+{
+  "name": "llm-council",
+  "version": "1.0.0",
+  "description": "LLM Council — Multi-model consensus engine. Send one prompt, get three AI models to debate and align.",
+  "main": "main.js",
+  "scripts": {
+    "start": "unset ELECTRON_RUN_AS_NODE && electron .",
+    "dev": "unset ELECTRON_RUN_AS_NODE && electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}
